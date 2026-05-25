@@ -42,7 +42,7 @@ const skillGroups = [
   {
     title: 'Backend & API',
     icon: '🧩',
-    items: ['FastAPI', 'REST', 'PostgreSQL', 'Supabase'],
+    items: [ 'REST APIs', 'PostgreSQL', 'Supabase','Basic FastAPI'],
   },
   {
     title: 'ERP & Business',
@@ -66,7 +66,7 @@ const projects = [
     title: 'BloomBelly',
     description:
       'Pregnancy tracking experience with stage-based guidance, health metrics, and nutrition support.',
-    tech: ['Flutter', 'FastAPI', 'PostgreSQL'],
+    tech: ['Flutter', 'FastAPI', 'Supabase', 'Figma'],
     href: 'https://github.com/shaha123s/bloombelly.git',
     image: bloomImage,
   },
@@ -74,7 +74,7 @@ const projects = [
     title: 'CareConnect',
     description:
       'Childcare marketplace app connecting parents with trusted sitters and scheduling tools.',
-    tech: ['Flutter', 'REST APIs', 'Supabase'],
+    tech: ['Flutter', 'REST APIs', 'Supabase', 'Figma'],
     href: 'https://github.com/Mozn-jamous/careconnect.git',
     image: careImage,
   },
@@ -90,7 +90,7 @@ const projects = [
     title: 'Pharmacy Management System',
     description:
       'Pharmacy operations dashboard with inventory, order management, and secure authorization.',
-    tech: ['Flutter', 'FastAPI', 'PostgreSQL'],
+    tech: ['Flutter', , 'Dart', 'PostgreSQL'],
     href: 'https://github.com/shaha123s/pharmacy-admin.git',
     image: phar,
   },
@@ -121,7 +121,7 @@ const experiences = [
     role: 'Web & App Developer',
     company: 'Freelance Projects',
     description:
-      'Built responsive applications, integrated backend services, and translated requirements into usable products.',
+      'Built responsive applications, worked on Supabase integration and responsive applications, and translated requirements into usable products.',
   },
 ]
 
@@ -353,8 +353,8 @@ function App() {
               </h1>
 
               <p className="mt-8 max-w-2xl text-lg leading-relaxed text-slate-400 sm:text-xl">
-                I craft elegant, scalable applications using Flutter, Python, JavaScript, and FastAPI. 
-                Building products that feel polished, perform beautifully, and solve real problems.
+                I build responsive mobile and web applications using Flutter, JavaScript, and modern development tools. 
+                Passionate about building clean, user-friendly, and responsive digital experiences.
               </p>
 
               <div className="mt-12 flex flex-col gap-4 sm:flex-row sm:items-center">
@@ -417,8 +417,8 @@ function App() {
           <div className="mx-auto max-w-7xl">
             <SectionTitle
               label="About"
-              title="A disciplined engineer who turns ideas into clean, scalable systems."
-              description="I combine strong technical foundations with real-world delivery experience to build products that feel polished and perform reliably. My background includes ERP solutions, mobile and web apps, backend services, and collaborative engineering workflows."
+              title="Software Engineering graduate passionate about building modern and user-friendly applications.."
+              description="I combine strong technical foundations with real-world delivery experience to build products that feel polished and perform reliably. My background includes ERP solutions, mobile and web apps, backend fundamentals, and collaborative engineering workflows."
             />
 
             <div className="grid gap-8 lg:grid-cols-[1fr_0.9fr]">
@@ -426,9 +426,9 @@ function App() {
                 <div className="absolute -right-12 -bottom-12 h-48 w-48 rounded-full bg-cyan-500/10 blur-3xl transition duration-700 group-hover:bg-cyan-500/15" />
                 <div className="relative z-10">
                   <p className="text-lg leading-8 text-slate-300">
-                    I am a Software Engineer focused on full stack delivery, ERP automation,
+                    I am a Software Engineer focused on mobile application development, ERP automation,
                     and building products that connect people with seamless digital experiences.
-                    I value clean architecture, thoughtful interfaces, and systems that scale.
+                    I value clean architecture, thoughtful interfaces, and clean and user-friendly applications.
                   </p>
 
                   <div className="mt-10 grid gap-4 sm:grid-cols-2">
@@ -437,7 +437,7 @@ function App() {
                         💻
                       </div>
                       <p className="mt-4 text-xs uppercase tracking-widest text-cyan-300/70 font-bold">Primary stack</p>
-                      <p className="mt-3 text-base font-bold text-white">Flutter, React, FastAPI</p>
+                      <p className="mt-3 text-base font-bold text-white">Flutter, React, REST APIs</p>
                     </div>
                     <div className="rounded-3xl border border-white/10 bg-gradient-to-br from-cyan-500/5 to-blue-500/5 p-6 ring-1 ring-cyan-400/10">
                       <div className="flex h-10 w-10 items-center justify-center rounded-lg bg-cyan-500/10 text-lg ring-1 ring-cyan-400/20">
@@ -598,7 +598,7 @@ function App() {
                 <div className="absolute -right-16 -top-16 h-48 w-48 rounded-full bg-cyan-500/10 blur-3xl transition duration-700 group-hover:bg-cyan-500/20" />
                 <div className="relative z-10">
                   <p className="text-lg leading-relaxed text-slate-300">
-                    Email is the fastest way to connect. I typically respond within a few hours and I'm passionate about discussing product vision, system design, and innovative solutions.
+                   I'm passionate about building user-friendly applications and continuously improving my development skills.
                   </p>
 
                   <div className="mt-12 space-y-6">

@@ -1,16 +1,76 @@
-# React + Vite
+# Shahad Portfolio
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Personal portfolio website for Shahad, a Software Engineering graduate passionate about mobile application development, responsive web interfaces, and modern UI design.
 
-Currently, two official plugins are available:
+## Live Demo
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+View Portfolio: [Portfolio Link]
 
-## React Compiler
+## About the Project
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+This portfolio website was built to showcase my projects, technical skills, certifications, and development experience in Flutter, Supabase, and web technologies.
 
-## Expanding the ESLint configuration
+The website highlights:
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+* Mobile application projects
+* UI/UX and responsive design
+* Web development projects
+* ERP and Odoo experience
+* Certifications and technical skills
+
+## Features
+
+* Responsive modern portfolio design
+* Smooth and clean user interface
+* Projects showcase section
+* Skills and certifications sections
+* Contact and social links integration
+* Mobile-friendly layout
+
+## Tech Stack
+
+* React
+* Vite
+* JavaScript
+* HTML5
+* CSS3
+
+## Projects Included
+
+* BloomBelly
+* CareConnect
+* Pharmacy Management System
+* Green Garden Website
+* Car Club Website
+
+## Tools & Technologies
+
+* Flutter
+* Supabase
+* REST APIs
+* Git & GitHub
+* Figma
+* Jira
+* Odoo ERP
+
+## Installation
+
+```bash
+npm install
+npm run dev
+```
+
+## Deployment
+
+The project can be deployed using:
+
+* Netlify
+* Vercel
+* GitHub Pages
+
+## Author
+
+Shahad Brighish
+
+GitHub: https://github.com/shaha123s
+LinkedIn: https://www.linkedin.com
