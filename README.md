@@ -1,76 +1,59 @@
-# Shahad Portfolio
+# Shahad Brighish — Developer Portfolio
 
-Personal portfolio website for Shahad, a Software Engineering graduate passionate about mobile application development, responsive web interfaces, and modern UI design.
+Personal portfolio website of **Shahad Brighish**, a Software Engineer focused on Flutter mobile development and frontend web development (HTML, CSS, JavaScript, React), with hands-on Odoo ERP experience.
 
-## Live Demo
+🔗 **Live:** [shahadhussam-portfolio.netlify.app](https://shahadhussam-portfolio.netlify.app/)
 
-View Portfolio: [Portfolio Link]
+<!-- Add a screenshot of the site here:
+![Portfolio preview](docs/preview.png)
+-->
 
-## About the Project
+## ✨ Highlights
 
-This portfolio website was built to showcase my projects, technical skills, certifications, and development experience in Flutter, Supabase, and web technologies.
+- Single-page layout with sections: **Home, About, Skills, Projects, Experience, Certifications, Contact**
+- Sticky navigation that highlights the current section while scrolling
+- Smooth scroll-reveal animations and hover effects
+- Project cards with screenshots, tech tags, and links to the code
+- Certification cards with links to the verified certificates
+- Fully responsive — designed to look good on phones, tablets, and desktops
 
-The website highlights:
+## 🛠️ Tech Stack
 
-* Mobile application projects
-* UI/UX and responsive design
-* Web development projects
-* ERP and Odoo experience
-* Certifications and technical skills
+| Area | Tools |
+| --- | --- |
+| Framework | React, Vite |
+| Styling | Tailwind CSS |
+| Hosting | Netlify |
 
-## Features
-
-* Responsive modern portfolio design
-* Smooth and clean user interface
-* Projects showcase section
-* Skills and certifications sections
-* Contact and social links integration
-* Mobile-friendly layout
-
-## Tech Stack
-
-* React
-* Vite
-* JavaScript
-* HTML5
-* CSS3
-
-## Projects Included
-
-* BloomBelly
-* CareConnect
-* Pharmacy Management System
-* Green Garden Website
-* Car Club Website
-
-## Tools & Technologies
-
-* Flutter
-* Supabase
-* REST APIs
-* Git & GitHub
-* Figma
-* Jira
-* Odoo ERP
-
-## Installation
+## 🚀 Run Locally
 
 ```bash
+# Install dependencies
 npm install
+
+# Start the dev server
 npm run dev
+
+# Build for production
+npm run build
 ```
 
-## Deployment
+## 📁 Structure
 
-The project can be deployed using:
+```
+src/
+├── assets/        # Project screenshots, logos, and images
+├── pages/         # Page components (Home)
+└── ...            # Entry files and styles
+```
 
-* Netlify
-* Vercel
-* GitHub Pages
+## 📬 Contact
 
-## Author
+- Email: ssf9219@gmail.com
+- GitHub: [@shaha123s](https://github.com/shaha123s)
+- LinkedIn: [Shahad Brighish](https://www.linkedin.com/in/shahad-brighish-4a67b239b)
+- Location: Sharjah, UAE
 
-Shahad Brighish
+## 📄 License
 
-GitHub: https://github.com/shaha123s
-LinkedIn: https://www.linkedin.com
+© Shahad Brighish. All rights reserved.
