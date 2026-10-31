@@ -11,6 +11,11 @@ const navItems = [
 
 const experience = [
   {
+  icon: '⚙️',
+  title: 'Real business module configuration',
+  text: 'Configured and used Odoo modules in real business operations — Point of Sale (including a restaurant client), Accounting, Inventory, Sales, Purchases, and HR/Attendance/Payroll — working hands-on with real transactions, not just setup.',
+},
+  {
     icon: '🛒',
     title: 'End-to-end client onboarding',
     text: 'Onboarded a real client company onto Odoo end-to-end: entered and organized product catalogs, and configured the Sales module to track orders and monitor sales performance.',

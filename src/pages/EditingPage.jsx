@@ -47,6 +47,8 @@ const reels = [
   { id: 'YFQK35pbNas', title: 'Reel edit 1' },
   { id: 'ZghMcCmB6Lk', title: 'Reel edit 2' },
   { id: 'v9tVJLYPBeI', title: 'Reel edit 3' },
+    { id: '5H7_qx8hk6o', title: 'Reel edit 4' },
+  { id: 'zAGqIFbfUyU', title: 'Reel edit 5' },
 ]
 
 const EditingPage = () => {
@@ -118,7 +120,7 @@ const EditingPage = () => {
           <p className="text-slate-400 leading-relaxed text-base sm:text-lg max-w-2xl">
             I edit short-form reels and social media content that's built to stop the scroll — clean cuts, tight pacing,
             styled captions, and sound design that keeps viewers watching. Freelance video editor working with
-            CapCut and One Shot.
+            CapCut and inShot.
           </p>
         </section>
 

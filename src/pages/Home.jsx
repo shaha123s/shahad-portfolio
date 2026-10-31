@@ -2,22 +2,15 @@ import { useEffect, useMemo, useState } from 'react'
 import heroImage from '../assets/kk.png'
 import bloomImage from '../assets/image_2026-03-29_14-11-25.png'
 import careImage from '../assets/care.png'
-import babyImage from '../assets/image_2026-03-29_16-31-24.png'
 import greenImage from '../assets/gar.jpg'
-import appImage from '../assets/hero.png'
 import phar from '../assets/mm.png'
-import car from '../assets/car.png'
 import odooLogo from '../assets/odoo.png'
+import corsLogo from '../assets/cors.png'
 import dataLogo from '../assets/data.png'
 import pyLogo from '../assets/py.png'
-import logo from '../assets/ff.png'
 import logo2 from '../assets/mmm.png'
 import via from '../assets/viaImage.jpg'
-
-
-
-
-
+import carStoryImage from '../assets/car-story-clean.png'
 
 const navItems = [
   { id: 'home', label: 'Home' },
@@ -33,17 +26,17 @@ const skillGroups = [
   {
     title: 'Languages',
     icon: '🧠',
-    items: ['Dart', 'Python', 'JavaScript', 'SQL'],
+    items: ['Dart', 'JavaScript', 'SQL', 'Python (Basic)'],
   },
   {
     title: 'Frontend & Mobile',
     icon: '📱',
-    items: ['Flutter', 'React', 'HTML', 'CSS','Vue (Basic)'],
+    items: ['Flutter', 'React', 'HTML', 'CSS', 'Vue (Basic)'],
   },
   {
     title: 'Backend & API',
     icon: '🧩',
-    items: [ 'REST APIs', 'PostgreSQL', 'Supabase','Basic FastAPI'],
+    items: ['REST APIs', 'PostgreSQL', 'Supabase'],
   },
   {
     title: 'ERP & Business',
@@ -53,76 +46,92 @@ const skillGroups = [
   {
     title: 'Tools',
     icon: '🛠️',
-    items: ['GitHub', 'Jira', 'Figma', 'Notion'],
-  },
-  {
-    title: 'Soft Skills',
-    icon: '💡',
-    items: ['Agile', 'Documentation', 'Problem Solving'],
+    items: ['GitHub', 'Jira', 'Figma', 'Notion', 'Netlify', 'Claude', 'Cursor'],
   },
 ]
 
 const projects = [
-  {
+   {
     title: 'BloomBelly',
     description:
-      'Full-stack pregnancy companion app (team project) — contributed Flutter UI development and Supabase integration. Features doctor-managed accounts, weekly fetal development tracking, personalized experiences for first-time mothers, mothers with children, and supporting fathers, plus an AI chatbot for health Q&A.',
-    tech: ['Flutter', 'FastAPI', 'Supabase', 'Figma'],
-    href: 'https://github.com/shaha123s/bloombelly.git',
+      'Graduation project (team): pregnancy companion app with doctor-managed accounts, weekly fetal development tracking, and personalized experiences for different user types. My role: Flutter UI and Supabase integration.',
+    tech: ['Flutter', 'Supabase', 'Figma'],
+    video: 'https://youtube.com/shorts/6ENB5rkpDCg',
     image: bloomImage,
   },
   {
     title: 'CareConnect',
     description:
-      ' Full-stack two-app system (parents + caregivers) connecting families with trusted childcare providers — booking, reviews, real-time shared database, and WhatsApp-based communication. I led requirements analysis and UX/UI design (Figma), built the Flutter frontend, and worked on the Supabase data layer, alongside a teammate on backend logic.',
-    tech: ['Flutter', 'PostgreSQL', 'Figma','jira'],
-    href: 'https://github.com/Mozn-jamous/careconnect.git',
+      'Semester project: two apps (parents + caregivers) connecting families with trusted childcare providers, with booking and reviews. I led requirements analysis and UX/UI design (Figma), built the Flutter frontend, and worked on the Supabase data layer.',
+    tech: ['Flutter', 'Supabase', 'Figma', 'Jira'],
+    video: 'https://youtu.be/_YQQHAR_vbQ',
     image: careImage,
   },
- 
+  {
+    title: 'Interactive Kids Storybooks',
+    description:
+      'Interactive Arabic storybook web apps for toddlers: branching choices, name/gender/photo personalization, narration, 3D page flip, animated SVG scenes, music and sound effects, and a printable certificate.',
+    tech: ['React', 'Vite', 'Web Audio', 'SVG & CSS'],
+    href: 'https://github.com/shaha123s/car_story',
+    demo: 'https://resplendent-empanada-3fff3b.netlify.app/',
+    image: carStoryImage,
+    contain: true,
+    type: 'Web',
+    
+  },
   {
     title: 'Pharmacy Management System',
     description:
-      'Pharmacy operations dashboard with inventory, order management, and secure authorization.',
-    tech: ['Flutter', 'Dart', 'PostgreSQL'],
-    href: 'https://github.com/shaha123s/pharmacy-admin.git',
+      'Flutter admin dashboard for inventory, medicine tracking, and pharmacy operations, with Supabase backend, role-based authentication, and real-time data sync.',
+    tech: ['Flutter', 'Dart', 'Supabase', 'PostgreSQL'],
     image: phar,
+   
   },
+  {
+    title: 'Via',
+    description:
+      'Solo project: a two-sided delivery app built with Flutter and Supabase, with separate customer and driver interfaces, role-based accounts, and order management.',
+    tech: ['Flutter', 'Dart', 'Supabase'],
+    href: 'https://github.com/shaha123s/delivery_app',
+    image: via,
+    
+  },
+ 
   {
     title: 'Green Garden',
     description:
-      'Responsive brand website for a landscaping startup with a modern design system.',
+      'Responsive brand website for a landscaping startup, built with plain HTML, CSS, and JavaScript.',
     tech: ['HTML', 'CSS', 'JavaScript'],
-    href: 'https://github.com/shaha123s/green-garden.git',
-    image: greenImage,
-  },
-  {
-  title: 'Via',
-  description:
-    'Solo project a two-sided delivery app (customer + driver) built with Flutter and Supabase. Features role-based accounts (client/driver), a driver dashboard for accepting and completing orders, and live location sharing via Google Maps integration.',
-  tech: ['Flutter', 'Supabase', 'Google Maps'],
-  href: 'https://github.com/shaha123s/delivery_app.git',
-  image: via,
-},
   
+    href: 'https://github.com/shaha123s/green-garden',
+    image: greenImage,
+    type: 'Web',
+  },
 ]
 
 const experiences = [
   {
-    role: 'Odoo ERP Intern',
-    company: 'Techno Solution',
-    description:
-      'Collaborated on ERP workflows, system configuration, and functional analysis for business processes.',
-  },
-  {
-    role: 'Web & App Developer',
-    company: 'Freelance Projects',
-    description:
-      'Built responsive applications, worked on Supabase integration and responsive applications, and translated requirements into usable products.',
-  },
+  role: 'Frontend Developer & Odoo Functional Trainee',
+  company: 'Techno Solution · May 2025 – Nov 2025',
+  description:
+    'Built the frontend of the company website (HTML, CSS, JavaScript). Implemented Odoo in 3 deployments (internal system, a restaurant, a client company): Sales, Purchases, Inventory, Accounting, HR, and POS with real company data. Completed 2 months of intensive Odoo functional training first.',
+},
 ]
 
+const education = {
+  title: 'B.Sc. Computer Engineering — Software Engineering',
+  subtitle: 'Al-Sham Private University · 2020 – 2025',
+  description:
+    'Graduation project: BloomBelly, a pregnancy companion app built with Flutter and Supabase.',
+}
+
 const certifications = [
+  {
+    title: 'Getting Started with Front-End and Web Development',
+    href: 'https://coursera.org/verify/TOCA3B6NPEGQ',
+    image: corsLogo,
+    subtitle: 'IBM via Coursera',
+  },
   {
     title: 'Odoo Functional Certification',
     href: 'https://drive.google.com/file/d/1X1UwqRYfDzb9AiJavD43IxSny2Z1rD9I/view?usp=drive_link',
@@ -159,7 +168,7 @@ const SectionTitle = ({ label, title, description }) => (
         {label}
       </p>
     </div>
-    <h2 className="text-3xl md:text-4xl lg:text-5xl font-bold text-white leading-tight">{title}</h2>
+    <h2 className="text-3xl md:text-4xl font-bold text-white leading-tight">{title}</h2>
     {description ? (
       <p className="mt-5 text-slate-400 text-base md:text-lg leading-relaxed max-w-2xl">{description}</p>
     ) : null}
@@ -186,7 +195,10 @@ const SkillCard = ({ icon, title, items }) => (
   </div>
 )
 
-const ProjectCard = ({ title, description, tech, href, image }) => (
+const btn =
+  'inline-flex items-center gap-2 rounded-md bg-gradient-to-r from-cyan-400 to-blue-400 px-3 py-2 text-xs font-bold text-slate-950 shadow-sm transition duration-300 hover:-translate-y-1 hover:shadow-[0_18px_60px_rgba(6,182,212,0.16)]'
+
+const ProjectCard = ({ title, description, tech, href, demo, video, image, contain, type = 'App', featured }) => (
   <div className="group relative overflow-hidden rounded-[28px] border border-white/8 bg-slate-950/60 p-0 shadow-[0_20px_80px_rgba(6,16,34,0.45)] transition duration-500 ease-out hover:-translate-y-2 hover:scale-[1.003] hover:ring-1 hover:ring-cyan-400/20 hover:shadow-[0_30px_120px_rgba(6,182,212,0.12)] backdrop-blur-sm card-glow">
     <div className="absolute inset-0 pointer-events-none bg-gradient-to-br from-cyan-500/6 via-transparent to-transparent opacity-0 transition duration-500 group-hover:opacity-100" />
     <div className="grid grid-cols-1 md:grid-cols-2 items-stretch">
@@ -195,25 +207,27 @@ const ProjectCard = ({ title, description, tech, href, image }) => (
           <img
             src={image}
             alt={`${title} screenshot`}
-            className="w-full h-48 sm:h-56 md:h-full object-cover transition-transform duration-500 ease-out group-hover:scale-105"
+            className={`w-full h-48 sm:h-56 md:h-full transition-transform duration-500 ease-out group-hover:scale-105 ${contain ? 'object-contain p-2' : 'object-cover'}`}
           />
         ) : (
           <div className="w-full h-48 bg-slate-900/60" />
         )}
-        <div className="absolute left-4 top-4 rounded-full bg-cyan-500/10 px-3 py-1 text-xs text-cyan-200 ring-1 ring-cyan-300/12">App</div>
+        <div className="absolute left-4 top-4 rounded-full bg-cyan-500/10 px-3 py-1 text-xs text-cyan-200 ring-1 ring-cyan-300/12">{type}</div>
       </div>
 
       <div className="relative z-10 p-6 md:p-8 flex flex-col justify-between">
         <div>
-          <div className="inline-flex items-center gap-2 rounded-full border border-cyan-400/12 bg-cyan-500/6 px-3 py-1.5 mb-4 transition duration-300">
-            <span className="h-2 w-2 rounded-full bg-cyan-400/80" />
-            <span className="text-xs font-medium text-cyan-200">Featured</span>
-          </div>
+          {featured ? (
+            <div className="inline-flex items-center gap-2 rounded-full border border-cyan-400/12 bg-cyan-500/6 px-3 py-1.5 mb-4 transition duration-300">
+              <span className="h-2 w-2 rounded-full bg-cyan-400/80" />
+              <span className="text-xs font-medium text-cyan-200">Featured</span>
+            </div>
+          ) : null}
           <h3 className="text-xl md:text-2xl font-bold text-white mb-2">{title}</h3>
           <p className="text-slate-400 leading-relaxed text-sm md:text-base">{description}</p>
         </div>
 
-        <div className="mt-6 flex items-center justify-between gap-4">
+        <div className="mt-6 flex flex-wrap items-center justify-between gap-4">
           <div className="flex flex-wrap gap-2">
             {tech.map((label) => (
               <span key={label} className="rounded-full border border-cyan-400/20 bg-slate-900/50 px-3 py-1 text-xs font-medium text-cyan-200 transition duration-300">
@@ -222,18 +236,27 @@ const ProjectCard = ({ title, description, tech, href, image }) => (
             ))}
           </div>
 
-          <div className="flex items-center gap-3">
-            {href ? (
-              <a
-                href={href}
-                target="_blank"
-                rel="noreferrer"
-                className="inline-flex items-center gap-2 rounded-md bg-gradient-to-r from-cyan-500 to-blue-500 px-3 py-2 text-xs font-semibold text-white shadow-sm transition duration-300 hover:-translate-y-1 hover:shadow-[0_18px_60px_rgba(6,182,212,0.16)]"
-              >
-                View Code
+          <div className="flex flex-wrap items-center gap-3">
+            {demo ? (
+              <a href={demo} target="_blank" rel="noreferrer" className={btn}>
+                Live Demo
                 <span className="text-sm">↗</span>
               </a>
             ) : null}
+            {video ? (
+              <a href={video} target="_blank" rel="noreferrer" className={btn}>
+                Watch Demo
+                <span className="text-sm">▶</span>
+              </a>
+            ) : null}
+            {href ? (
+              <a href={href} target="_blank" rel="noreferrer" className={btn}>
+                View Code
+                <span className="text-sm">↗</span>
+              </a>
+            ) : (
+              <span className="text-xs text-slate-400">Private repo · code on request</span>
+            )}
           </div>
         </div>
       </div>
@@ -258,9 +281,9 @@ function Home() {
 
   const stats = useMemo(
     () => [
-      { label: 'Apps launched', value: '5+' },
-      { label: 'Tech stack', value: 'Flutter · Python · JS' },
-      { label: 'ERP experience', value: 'Odoo · Workflow' },
+      { label: 'Projects built', value: '6' },
+      { label: 'Odoo deployments', value: '3' },
+      { label: 'Main stack', value: 'Flutter' },
     ],
     [],
   )
@@ -287,7 +310,7 @@ function Home() {
           }
         })
       },
-      { threshold: 0.18 },
+      { threshold: 0.05 },
     )
 
     document.querySelectorAll('.reveal').forEach((section) => observer.observe(section))
@@ -310,7 +333,7 @@ function Home() {
             <img src={logo2} alt="Shahad avatar" className="h-12 w-12 rounded-full object-cover ring-1 ring-cyan-300/30 transition group-hover:ring-cyan-300/50" />
             <div>
               <p className="text-sm font-bold uppercase tracking-widest text-white">Shahad</p>
-              <p className="text-xs text-slate-400">Software Engineer</p>
+              <p className="text-xs text-slate-400">Frontend & Flutter Developer</p>
             </div>
           </a>
 
@@ -330,6 +353,13 @@ function Home() {
             ))}
           </nav>
         </div>
+        <nav className="flex gap-6 overflow-x-auto px-6 pb-3 md:hidden">
+          {navItems.map((item) => (
+            <a key={item.id} href={`#${item.id}`} className="whitespace-nowrap text-sm font-medium text-slate-300 hover:text-white">
+              {item.label}
+            </a>
+          ))}
+        </nav>
       </header>
 
       <main className="overflow-hidden">
@@ -342,21 +372,21 @@ function Home() {
             <div className="relative z-10">
               <div className="inline-flex items-center gap-2 rounded-full border border-cyan-400/20 bg-cyan-500/10 px-4 py-2 mb-6">
                 <span className="h-2 w-2 rounded-full bg-cyan-400 animate-pulse" />
-                <span className="text-sm font-medium text-cyan-200">Available for opportunities</span>
+                <span className="text-sm font-medium text-cyan-200">Available for remote & freelance work</span>
               </div>
 
               <h1 className="mt-8 max-w-4xl text-3xl font-extrabold tracking-tight text-white sm:text-4xl md:text-5xl lg:text-5xl xl:text-6xl leading-snug">
-                Engineering modern digital solutions.
+                Frontend & Flutter Developer building clean, user-friendly apps.
               </h1>
 
               <p className="mt-8 max-w-2xl text-lg leading-relaxed text-slate-400 sm:text-xl">
-                I turn ideas into mobile apps with Flutter and modern web experiences with React and JavaScript simple, fast, and enjoyable to use.
+                I turn ideas into mobile apps with Flutter and modern web experiences with React and JavaScript — simple, fast, and enjoyable to use.
               </p>
 
-              <div className="mt-12 flex flex-col gap-4 sm:flex-row sm:items-center">
+              <div className="mt-12 flex flex-col gap-4 sm:flex-row sm:flex-wrap sm:items-center">
                 <a
                   href="#projects"
-                  className="glow-btn group inline-flex items-center justify-center rounded-2xl bg-gradient-to-r from-cyan-500 to-blue-500 px-8 py-4 text-base font-bold text-white transition hover:shadow-[0_0_40px_rgba(6,182,212,0.4)] hover:-translate-y-1"
+                  className="glow-btn group inline-flex items-center justify-center rounded-2xl bg-gradient-to-r from-cyan-400 to-blue-400 px-8 py-4 text-base font-bold text-slate-950 transition hover:shadow-[0_0_40px_rgba(6,182,212,0.4)] hover:-translate-y-1"
                 >
                   View My Work
                   <span className="ml-2 transition group-hover:translate-x-1">↓</span>
@@ -366,6 +396,13 @@ function Home() {
                   className="inline-flex items-center justify-center rounded-2xl border border-white/20 bg-white/5 px-8 py-4 text-base font-bold text-white transition hover:border-cyan-400/50 hover:bg-cyan-500/10 hover:-translate-y-1"
                 >
                   Get in Touch
+                </a>
+                <a
+                  href="/Shahad_Brighish_CV.pdf"
+                  download
+                  className="inline-flex items-center justify-center rounded-2xl border border-white/20 bg-white/5 px-8 py-4 text-base font-bold text-white transition hover:border-cyan-400/50 hover:bg-cyan-500/10 hover:-translate-y-1"
+                >
+                  Download CV
                 </a>
               </div>
 
@@ -400,7 +437,6 @@ function Home() {
                     <div className="mt-5 flex flex-wrap gap-2 text-xs font-semibold uppercase tracking-[0.26em] text-cyan-300/75">
                       <span className="rounded-full bg-cyan-500/10 px-3 py-1">Flutter UI</span>
                       <span className="rounded-full bg-slate-900/70 px-3 py-1">Mobile Design</span>
-                      <span className="rounded-full bg-slate-900/70 px-3 py-1">Polished Motion</span>
                     </div>
                   </div>
                 </div>
@@ -422,7 +458,7 @@ function Home() {
                 <div className="absolute -right-12 -bottom-12 h-48 w-48 rounded-full bg-cyan-500/10 blur-3xl transition duration-700 group-hover:bg-cyan-500/15" />
                 <div className="relative z-10">
                   <p className="text-lg leading-8 text-slate-300">
-                I am a Software Engineer focused on Flutter mobile development and frontend web development (HTML, CSS, JavaScript), along with ERP automation,
+                    I am a Software Engineer focused on Flutter mobile development and frontend web development (HTML, CSS, JavaScript), along with Odoo ERP implementation.
                   </p>
 
                   <div className="mt-10 grid gap-4 sm:grid-cols-2">
@@ -448,33 +484,33 @@ function Home() {
                 <div className="group relative overflow-hidden rounded-[28px] border border-white/10 bg-white/5 p-6 shadow-[0_18px_60px_rgba(15,23,42,0.24)] transition duration-500 hover:-translate-y-2 hover:border-cyan-400/40 backdrop-blur-sm">
                   <div className="absolute -right-4 -top-4 h-16 w-16 rounded-full bg-cyan-500/10 blur-xl transition duration-700 group-hover:bg-cyan-500/20" />
                   <div className="relative z-10">
-                    <span className="text-2xl">🧠</span>
-                    <p className="text-xs uppercase tracking-widest text-cyan-300/70 font-bold mt-3">Problem solver</p>
-                    <p className="mt-2 text-lg font-bold text-white">Analytical thinking</p>
+                    <span className="text-2xl">🌍</span>
+                    <p className="text-xs uppercase tracking-widest text-cyan-300/70 font-bold mt-3">Languages</p>
+                    <p className="mt-2 text-lg font-bold text-white">Arabic · English</p>
                   </div>
                 </div>
                 <div className="group relative overflow-hidden rounded-[28px] border border-white/10 bg-white/5 p-6 shadow-[0_18px_60px_rgba(15,23,42,0.24)] transition duration-500 hover:-translate-y-2 hover:border-cyan-400/40 backdrop-blur-sm">
                   <div className="absolute -right-4 -top-4 h-16 w-16 rounded-full bg-cyan-500/10 blur-xl transition duration-700 group-hover:bg-cyan-500/20" />
                   <div className="relative z-10">
-                    <span className="text-2xl">🤝</span>
-                    <p className="text-xs uppercase tracking-widest text-cyan-300/70 font-bold mt-3">Team delivery</p>
-                    <p className="mt-2 text-lg font-bold text-white">Agile collaboration</p>
+                    <span className="text-2xl">🕒</span>
+                    <p className="text-xs uppercase tracking-widest text-cyan-300/70 font-bold mt-3">Timezone</p>
+                    <p className="mt-2 text-lg font-bold text-white">UTC+3 (Riyadh)</p>
                   </div>
                 </div>
                 <div className="group relative overflow-hidden rounded-[28px] border border-white/10 bg-white/5 p-6 shadow-[0_18px_60px_rgba(15,23,42,0.24)] transition duration-500 hover:-translate-y-2 hover:border-cyan-400/40 backdrop-blur-sm">
                   <div className="absolute -right-4 -top-4 h-16 w-16 rounded-full bg-cyan-500/10 blur-xl transition duration-700 group-hover:bg-cyan-500/20" />
                   <div className="relative z-10">
-                    <span className="text-2xl">🎯</span>
-                    <p className="text-xs uppercase tracking-widest text-cyan-300/70 font-bold mt-3">Product mindset</p>
-                    <p className="mt-2 text-lg font-bold text-white">User-focused design</p>
+                    <span className="text-2xl">💻</span>
+                    <p className="text-xs uppercase tracking-widest text-cyan-300/70 font-bold mt-3">Work mode</p>
+                    <p className="mt-2 text-lg font-bold text-white">Remote · Freelance</p>
                   </div>
                 </div>
                 <div className="group relative overflow-hidden rounded-[28px] border border-white/10 bg-white/5 p-6 shadow-[0_18px_60px_rgba(15,23,42,0.24)] transition duration-500 hover:-translate-y-2 hover:border-cyan-400/40 backdrop-blur-sm">
                   <div className="absolute -right-4 -top-4 h-16 w-16 rounded-full bg-cyan-500/10 blur-xl transition duration-700 group-hover:bg-cyan-500/20" />
                   <div className="relative z-10">
-                    <span className="text-2xl">⚡</span>
-                    <p className="text-xs uppercase tracking-widest text-cyan-300/70 font-bold mt-3">Quality</p>
-                    <p className="mt-2 text-lg font-bold text-white">Reliable delivery</p>
+                    <span className="text-2xl">🎓</span>
+                    <p className="text-xs uppercase tracking-widest text-cyan-300/70 font-bold mt-3">Education</p>
+                    <p className="mt-2 text-lg font-bold text-white">B.Sc. Software Eng.</p>
                   </div>
                 </div>
               </div>
@@ -486,7 +522,7 @@ function Home() {
           <div className="mx-auto max-w-7xl">
             <SectionTitle
               label="Skills"
-              title="Core tools and technologies I ship polished software with."
+              title="Core tools and technologies."
               description="From mobile and web interfaces to backend services and ERP systems, I enjoy building maintainable code with modern best practices."
             />
 
@@ -502,7 +538,7 @@ function Home() {
           <div className="mx-auto max-w-7xl">
             <SectionTitle
               label="Projects"
-              title="Selected applications and systems built with modern stacks."
+              title="Selected projects."
               description="Each project blends usability, performance, and a clear technical architecture to solve real user needs."
             />
 
@@ -518,7 +554,7 @@ function Home() {
           <div className="mx-auto max-w-7xl">
             <SectionTitle
               label="Experience"
-              title="Hands-on work across ERP, web, and mobile domains."
+              title="Experience & education."
               description="I contribute to every stage of delivery, from requirements through implementation and QA."
             />
 
@@ -531,6 +567,11 @@ function Home() {
                   description={item.description}
                 />
               ))}
+              <InfoCard
+                title={education.title}
+                subtitle={education.subtitle}
+                description={education.description}
+              />
             </div>
           </div>
         </section>
@@ -539,11 +580,11 @@ function Home() {
           <div className="mx-auto max-w-7xl">
             <SectionTitle
               label="Certifications"
-              title="Verified knowledge across ERP, analytics, and development."
+              title="Certifications."
               description="I continue to sharpen my skills with certifications that support strong delivery and system design."
             />
 
-            <div className="grid gap-6 md:grid-cols-3">
+            <div className="grid gap-6 md:grid-cols-2 xl:grid-cols-4">
               {certifications.map((cert) => (
                 <div
                   key={cert.title}
@@ -584,7 +625,7 @@ function Home() {
             <SectionTitle
               label="Contact"
               title="Let's work together on something great."
-              description="I'm actively seeking new opportunities. Whether it's a full-time role, freelance project, or collaboration—I'd love to hear from you."
+              description="I'm actively seeking new opportunities, preferably remote, and available for freelance projects. Also open to on-site roles"
             />
 
             <div className="grid gap-10 lg:grid-cols-[1.2fr_0.9fr]">
@@ -592,7 +633,7 @@ function Home() {
                 <div className="absolute -right-16 -top-16 h-48 w-48 rounded-full bg-cyan-500/10 blur-3xl transition duration-700 group-hover:bg-cyan-500/20" />
                 <div className="relative z-10">
                   <p className="text-lg leading-relaxed text-slate-300">
-                   I'm passionate about building user-friendly applications and continuously improving my development skills.
+                    I'm passionate about building user-friendly applications and continuously improving my development skills.
                   </p>
 
                   <div className="mt-12 space-y-6">
@@ -602,7 +643,7 @@ function Home() {
                       </div>
                       <div>
                         <p className="text-xs uppercase tracking-widest text-cyan-300/70 font-bold">Email</p>
-                        <a href="mailto:ssf9219@gmail.com" className="mt-2 text-lg font-bold text-white hover:text-cyan-300 transition">
+                        <a href="mailto:ssf9219@gmail.com" className="mt-2 block text-lg font-bold text-white hover:text-cyan-300 transition">
                           ssf9219@gmail.com
                         </a>
                       </div>
@@ -613,7 +654,7 @@ function Home() {
                       </div>
                       <div>
                         <p className="text-xs uppercase tracking-widest text-cyan-300/70 font-bold">Location</p>
-                        <p className="mt-2 text-lg font-bold text-white">Sharjah, UAE</p>
+                        <p className="mt-2 text-lg font-bold text-white">Riyadh, Saudi Arabia</p>
                       </div>
                     </div>
                   </div>
@@ -666,7 +707,7 @@ function Home() {
                     GitHub
                   </a>
                   <a
-                    href="https://linkedin.com/in/shahad-hussam"
+                    href="https://www.linkedin.com/in/shahad-brighish-4a67b239b"
                     target="_blank"
                     rel="noreferrer"
                     className="inline-flex items-center gap-2 text-slate-400 hover:text-cyan-300 transition"
@@ -686,8 +727,7 @@ function Home() {
 
             <div className="border-t border-white/10 pt-12">
               <div className="flex flex-col gap-4 text-center md:flex-row md:items-center md:justify-between">
-                <p className="text-sm text-slate-400">© {new Date().getFullYear()} Shahad Hussam Brighish. All rights reserved.</p>
-                <p className="text-xs text-slate-500">Designed & built for a premium developer experience</p>
+                <p className="text-sm text-slate-400">© {new Date().getFullYear()} Shahad Brighish. All rights reserved.</p>
               </div>
             </div>
           </div>
